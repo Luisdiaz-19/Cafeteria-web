@@ -1,0 +1,101 @@
+body { 
+  background: #f4f6f9; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+  font-size: 14px;
+}
+
+.sidebar { 
+  height:100vh; 
+  background: #1e1e2f; /* 🔄 Cambiado de marrón a un gris oscuro elegante */
+  color:white; 
+  padding-top:20px; 
+  position:fixed; 
+  width:240px; 
+}
+
+.sidebar h2 { 
+  text-align:center; 
+  font-family:'Georgia', serif; 
+  font-style:italic; 
+  margin-bottom:30px; 
+}
+
+.sidebar a { 
+  color:#cfd8dc; 
+  text-decoration:none; 
+  display:block; 
+  padding:12px 20px; 
+  font-size:5px; 
+}
+
+.sidebar a:hover { 
+  background:#2c2c3a; 
+  color:#fff; 
+  border-radius:5px; 
+}
+
+.main-content { 
+  margin-left:5px; 
+  padding:25px; 
+}
+
+.header-title { 
+  font-family:'Georgia', serif; 
+  font-style:italic; 
+  color:#2c3e50; 
+}
+
+.btn-coffee { 
+  background-color:#2c3e50; 
+  color:white; 
+}
+
+.btn-coffee:hover { 
+  background-color:#1a252f; 
+  color:white; 
+}
+
+/* 💡 Estilo moderno para el número de pedido */
+.accordion-button::before {
+  content: "#";
+  font-weight: bold;
+  color: #3498db;
+  margin-right: 4px;
+}
+
+.accordion-button {
+  background: #ffffff;
+  border: 1px solid #dcdde1;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  font-weight: 500;
+  color: #34495e;
+  font-size: 16px
+}
+
+.accordion-button:not(.collapsed) {
+  background: #ecf5ff; /* color suave cuando se expande */
+  color: #2c3e50;
+}
+
+.accordion-item {
+  border: none;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.accordion-body {
+  background: #fff;
+  border-top: 1px solid #dcdde1;
+}
+
+.table th, 
+.table td {
+  vertical-align: middle;
+  font-size: 14px
+}
+
+.table th {
+  background: #f9fafc;
+  font-weight: 600;
+}

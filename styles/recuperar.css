@@ -1,0 +1,119 @@
+/* === RESET GENERAL === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* === BASE === */
+body, html {
+  height: 100%;
+  font-family: "Inter", sans-serif;
+  background-color: #f5f8ff;
+  color: #343a40;
+}
+
+/* === CONTENEDOR IZQUIERDO === */
+#auth-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3rem;
+  background-color: #ffffff;
+  box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+
+.auth-logo img.logo {
+  display: block;
+  width: 240px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 0 1.5rem;
+  object-fit: contain;
+}
+
+/* === TÍTULOS === */
+.auth-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #4b0082;
+}
+
+.auth-subtitle {
+  color: #6c757d;
+}
+
+/* === CAMPOS === */
+.form-control {
+  background-color: #f8f9fa;
+  border: 1px solid #dce1f1;
+  border-radius: 0.75rem;
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  color: #212529;
+}
+
+.form-control:focus {
+  border-color: #4b0082;
+  box-shadow: 0 0 0 0.2rem rgba(75, 0, 130, 0.25);
+}
+
+/* === ICONOS === */
+.has-icon-left .form-control {
+  padding-left: 2.8rem;
+}
+
+.form-control-icon {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  color: #4b0082;
+  font-size: 1.2rem;
+}
+
+/* === BOTÓN === */
+.btn-login {
+  background-color: #4b0082;
+  color: #fff;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.btn-login:hover {
+  background-color: #5c0aa5;
+  transform: translateY(-1px);
+}
+
+/* === TEXTOS Y ENLACES === */
+.text-warning {
+  color: #f5b301 !important;
+}
+
+.text-gray-600 {
+  color: #6c757d;
+}
+
+/* === ALERTA === */
+.alert {
+  border-radius: 0.75rem;
+  font-size: 0.95rem;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* === LADO DERECHO === */
+#auth-right {
+  background: linear-gradient(135deg, #4b0082 0%, #7b1fa2 100%);
+  background-size: cover;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 992px) {
+  #auth-left {
+    padding: 2rem;
+  }
+  .auth-title {
+    font-size: 1.8rem;
+  }
+}

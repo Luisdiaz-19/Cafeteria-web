@@ -1,0 +1,29 @@
+
+    body {
+      background-color: #fdf6f0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .main-content {
+      margin-left: 240px;
+      padding: 25px;
+    }
+    .card {
+      background: #fff8f3;
+      border: 1px solid #e0c097;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+    .btn-coffee {
+      background-color: #6f4e37;
+      color: white;
+    }
+    .btn-coffee:hover {
+      background-color: #5d4037;
+      color: white;
+    }
+    .header-title {
+      font-family: 'Georgia', serif;
+      font-style: italic;
+      color: #6f4e37;
+    }
+  

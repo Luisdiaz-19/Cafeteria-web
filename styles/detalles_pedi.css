@@ -1,0 +1,42 @@
+body {
+      background-color: #fdf6f0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      padding: 20px;
+    }
+    .card {
+      border-radius: 10px;
+      border: none;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .header-title {
+      color: #1028ffff;
+      font-family: 'Georgia', serif;
+      font-style: italic;
+      font-weight: bold;
+    }
+    .btn-login {
+      background-color: #1028ffff;
+      border-color: #1028ffff;
+      color: white;
+    }
+    .btn-login:hover {
+      background-color: #1028ffff;
+      border-color: #1028ffff;
+    }
+    table thead {
+      background-color: #1028ffff;
+      color: white;
+    }
+    /* Badges con colores coherentes */
+    .badge-pendiente {
+      background-color: #ffc107;
+      color: #212529;
+    }
+    .badge-pagada {
+      background-color: #198754;
+      color: white;
+    }
+    .badge-cancelada {
+      background-color: #dc3545;
+      color: white;
+    }
